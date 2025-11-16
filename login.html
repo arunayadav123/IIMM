@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- welcome start -->
+        <div class="row  welcome py-2 fw-bold">
+            <div class="col-sm-4" style="text-align: center;  color:white;">Welcome IIMM ayodhya</div>
+            <div class="col-sm-4 "></div>
+            <div class="col-sm-4 " style="text-align: center; color:white;">Home | IIMM Branches | AICTE Corner</div>
+        </div>
+        <!-- welcome end -->
+        <!-- mid point start -->
+        <div class="row mt-3">
+            <div class="col-sm-2 text-end ">
+                <img src="./images/Logo-IIMM-1 (1).png" class="img-fluid" style="max-height: 100px; max-width: 100px;"
+                    alt="">
+            </div>
+            <div class="col-sm-3 py-3">
+                <h3 class="fw-bold">IIMM,Ayodhya</h3>
+                <h6>Indian Institute of Materials Management</h6>
+            </div>
+            <div class="col-sm-4 py-3">
+                <img src="./images/g20-logo.png" class="img-fluid" style="max-height:70px; max-width:200px;" alt="">
+                <button class="btn btn-light"> <i class="fa-solid fa-award"></i>An Institute Of Eminence</button>
+            </div>
+            <div class="col-sm-3 py-3 text-center">
+                <p> <i class="fa-solid fa-phone fa-shake"></i> Call US:+91 94150 25623</p>
+                <p> <i class="fa-solid  fa-envelope fa-bounce"></i>Mail us:iim**@gmail.com</p>
+            </div>
+        </div>
+        <!-- mid point end -->
+        <!-- navbar start -->
+        <div class="row ">
+            <div class="col-sm-12 p-0 ">
+                <nav class="navbar navbar-expand-lg navbar">
+                    <div class="container-fluid ">
+                        <a class="navbar-brand" href="#"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 text-light mb-lg-0 mx-auto">
+                                <li class="nav-item mx-2 ">
+                                    <a class="nav-link active text-white" aria-current="page" href="index.html">Home |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link text-white" href="About us.html">About us |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link active text-white" aria-current="page" href="#">Education |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link text-white" href="#">Events |</a>
+                                </li>
+                                <li class="nav-item mx-2 ">
+                                    <a class="nav-link active text-white" aria-current="page" href="See All.html">knowledge Bank
+                                        |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link text-white" href="#">Membership |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link active text-white" aria-current="page" href="#">MMR |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link text-white" href="login.html">Login |</a>
+                                </li>
+                                <li class="nav-item mx-2">
+                                    <a class="nav-link text-white" href="Contact Us.html">Contact Us |</a>
+                                </li>
+
+                            </ul>
+
+
+                        </div>
+                </nav>
+            </div>
+        </div>
+        <!-- navbar end -->
+
+        
+        <!-- contact us gallary start -->
+       
+              <div class="row mt-4 mis" >
+                <div class="col-sm-6 mx-auto ">
+                    <div class="card shadow-lg border-0 rounded-4 bg-primary mt-5 py-5">
+                        <div class="card-body p-4">
+                            <div class="row mt-5 ">
+                                <div class="col-sm-6 mx-auto ">
+                                    <h1 class="heading">Login Form</h1>
+                                </div>
+                            </div>
+                            <div class="alert alert-danger d-none" id="alertBox" role="alert">
+                                ⚠ Please enter details before submitting!
+                            </div>
+                            <form id="loginForm" novalidate>
+                                <div class="mb-3">
+                                    <label for="username" class="form-label">Username</label>
+                                    <input type="text" class="form-control" id="username" placeholder="Enter username"
+                                        required>
+                                    <div class="invalid-feedback">Please enter your username.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="password" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="password"
+                                        placeholder="Enter password" required>
+                                    <div class="invalid-feedback">Please enter your password.</div>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100 py-2">Login</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        <!--contact us gallary end -->
+
+
+        <!-- footer start -->
+
+        <footer class="bg-primary text-white pt-5 pb-3 mt-4 ">
+            <div class="container">
+                <div class="row gy-4">
+
+                    <!-- About Section -->
+                    <div class="col-lg-4 col-md-6">
+                        <h5 class="text-uppercase mb-3">Welcome To IIMM</h5>
+                        <p class="small">
+                            IIMM is dedicated to the promotion of the profession of Materials Management and with its
+                            multifarious activities, including EDP, seminars, workshops, in-house training programs and
+                            consultancy assignment.
+                        </p>
+                    </div>
+
+
+
+                    <!-- Contact Section -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="text-uppercase mb-3">Get In Touch</h5>
+                        <ul class="list-unstyled small">
+                            <li><strong> <i class="fa-solid fa-location-dot"></i>Address:</strong><br> Prabhat Nagar,
+                                Raebareli Road, Ayodhya (Faizabad), UP-224001</li>
+                            <li class="mt-2"><strong> <i class="fa-solid fa-envelope"></i> Email:</strong>
+                                info@imaayodhya.com</li>
+                            <li class="mt-2"><strong> <i class="fa-solid fa-phone"></i> Phone:</strong><br> 9455544793,
+                                9454134701, 9794306038</li>
+                        </ul>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="text-uppercase mb-3">Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none d-block mb-1">Home</a></li>
+                            <li><a href="#" class="text-white text-decoration-none d-block mb-1">About Us</a></li>
+                            <li><a href="#" class="text-white text-decoration-none d-block mb-1">Our Classes</a></li>
+                            <li><a href="#" class="text-white text-decoration-none d-block mb-1">Our Teachers</a></li>
+                            <li><a href="#" class="text-white text-decoration-none d-block mb-1">Our Blog</a></li>
+                            <li><a href="#" class="text-white text-decoration-none d-block">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="text-uppercase mb-3">Newsletter</h5>
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3 input-group">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                                <span class="input-group-text  text-white">
+                                    <i class="fa-brands fa-telegram"
+                                        style="  color: rgb(251, 118, 51);font-size: 30px;"></i>
+                                      </span>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 fw-bold">Subscribe</button>
+                        </form>
+                    </div>
+
+                </div>
+                <footer class="footer-follow py-4">
+                    <!-- <div class="container text-center"> -->
+                    <h5 class="text-uppercase text-white mb-3">Follow Us***</h5>
+
+                    <div class="social-icons">
+                        <a href="#" class="facebook"><i class="fa-brands fa-facebook"
+                                style="color: rgb(32, 3, 148);font-size: 40px;"></i></a>
+                        <a href="#" class="twitter"><i class="fa-brands fa-twitter"
+                                style="color: rgb(89, 162, 226);font-size: 40px;"></i></a>
+                        <a href="#" class="linkedin"><i class="fa-brands fa-linkedin-in"
+                                style="color: rgb(9, 40, 67);font-size: 40px;"></i></a>
+                        <a href="#" class="instagram"><i class="fa-brands fa-instagram"
+                                style="color: rgb(173, 11, 103);font-size: 40px;"></i></a>
+                        <a href="#" class="youtube"><i class="fa-brands fa-youtube"
+                                style="color: rgb(164, 8, 8);font-size: 40px;"></i></a>
+                    </div>
+
+
+
+                </footer>
+                <hr class="border-light mt-4">
+                <div class="text-center small">
+                    © <a href="https://www.imaayodhya.com"
+                        class="text-white text-decoration-none">www.imaayodhya.com</a>.
+                    All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+        <!-- footer end -->
+    </div>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+</body>
+
+</html>
